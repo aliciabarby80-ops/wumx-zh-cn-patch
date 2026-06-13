@@ -1,0 +1,18 @@
+# Generated / proprietary application artifacts
+backup/
+logs/
+work/app.asar*
+work/app_unpacked/
+work/app_pack_verify/
+work/original_source/
+
+# Generated reports and inventories
+work/*_inventory.txt
+work/i18n_candidates.txt
+work/patch_counts.txt
+
+# Local OS/editor noise
+.DS_Store
+Thumbs.db
+*.log
+
